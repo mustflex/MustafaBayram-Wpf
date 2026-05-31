@@ -1,0 +1,28 @@
+﻿<Window
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:MUSTAFABAYRAM.Views"
+        xmlns:ViewModels="clr-namespace:MUSTAFABAYRAM.ViewModels" x:Class="MUSTAFABAYRAM.Views.KullaniciWindow"
+        mc:Ignorable="d"
+        Title="KullaniciWindow" Height="450" Width="762">
+    <Window.DataContext>
+        <ViewModels:KullaniciEditViewModel/>
+    </Window.DataContext>
+    <StackPanel RenderTransformOrigin="0.496,0.523" Margin="0,152,348,-1">
+        <StackPanel.RenderTransform>
+            <TransformGroup>
+                <ScaleTransform/>
+                <SkewTransform/>
+                <RotateTransform Angle="-0.143"/>
+                <TranslateTransform X="0.015" Y="0.008"/>
+            </TransformGroup>
+        </StackPanel.RenderTransform>
+        <TextBlock TextWrapping="Wrap" Text="Kullanıcı Bilgileri" Style="{DynamicResource MaterialDesignHeadline5TextBlock}"/>
+        <TextBox TextWrapping="Wrap" Text="Eposta" Width="413" RenderTransformOrigin="0.496,0.633" Style="{DynamicResource MaterialDesignOutlinedTextFieldTextBox}"/>
+        <TextBox TextWrapping="Wrap" Text="Parola" Width="412" Style="{DynamicResource MaterialDesignOutlinedTextFieldTextBox}"/>
+        <Button Content="KAYDET" Style="{DynamicResource MaterialDesignRaisedButton}" Command="{Binding TamamCommand}" CommandParameter="{Binding TamamCommand}"/>
+        <Button Content="İPTAL" Style="{DynamicResource MaterialDesignFlatAccentButton}" Command="{Binding IptalCommand}" CommandParameter="{Binding IptalCommand}"/>
+    </StackPanel>
+</Window>
